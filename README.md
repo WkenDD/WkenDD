@@ -1,5 +1,6 @@
 
-<img width="1200" height="300" alt="banner" src="https://github.com/user-attachments/assets/b8fed693-f045-4bba-94f6-30fa3eb9361d" />
+<img width="800" height="200" alt="Comp2_1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/dd14e375-9475-4c3a-87e7-8cd0505f463b" />
+
 
 <h1 align="center">Hey, I'm Grehista! 👋</h1>
 
